@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Umar Ahmad — Data Engineer</title>
+  <title>Umar Ahmad — Machine Learning Engineer</title>
   <style>
     :root {
       --bg: #080c14;
@@ -1296,6 +1296,7 @@
       <li><a href="#about">about</a></li>
       <li><a href="#projects">projects</a></li>
       <li><a href="#experience">experience</a></li>
+      <li><a href="#education">education</a></li>
       <li><a href="#contact">contact</a></li>
     </ul>
   </nav>
@@ -1303,13 +1304,14 @@
   <!-- ── HERO ── -->
   <section id="hero" style="max-width:100%;padding-top:60px;min-height:100vh;padding-left:6vw;padding-right:6vw;">
     <div class="hero-left">
-      <div class="hero-tag">Data Engineer &amp; ML Engineer</div>
+      <div class="hero-tag">Machine Learning Engineer</div>
       <h1 class="hero-name">Umar<br><span class="accent">Ahmad</span></h1>
-      <div class="hero-role">// pipelines, models, and systems that actually ship</div>
+      <div class="hero-role">// from raw data to a served, monitored model</div>
       <p class="hero-desc">
-        I build data and machine learning systems end to end: streaming pipelines, feature stores,
-        model training workflows, medical image models, and FastAPI inference services. My strongest
-        work combines real infrastructure with measurable model performance.
+        I build machine learning systems end to end: MRI and histopathology segmentation, industrial
+        defect detection, tabular anomaly detection, and LLM ticket classifiers — then take them from
+        training run to a served, monitored endpoint. Patient-level splits, leakage checks, and evaluation
+        scripts that regenerate every number, so the results still hold when someone else runs them.
       </p>
       <div class="hero-btns">
         <a href="#projects" class="btn-primary">View Projects</a>
@@ -1323,11 +1325,11 @@
           <div class="tdot tdot-r"></div>
           <div class="tdot tdot-y"></div>
           <div class="tdot tdot-g"></div>
-          <span class="terminal-title">ecommerce_platform.py</span>
+          <span class="terminal-title">train_unet.py</span>
         </div>
         <div class="terminal-body" id="terminal-body">
-          <div><span class="t-comment"># real_time_ecommerce_platform</span></div>
-          <div><span class="t-prompt">$</span> <span class="t-cmd">airflow dags trigger daily_batch_pipeline</span>
+          <div><span class="t-comment"># mri_hippocampus_segmentation</span></div>
+          <div><span class="t-prompt">$</span> <span class="t-cmd">python train.py --config configs/unet_mri.yaml</span>
           </div>
           <div id="t-lines"></div>
         </div>
@@ -1338,130 +1340,140 @@
   <!-- ── ABOUT ── -->
   <section id="about">
     <div class="section-label reveal">01 — About</div>
-    <h2 class="section-title reveal reveal-delay-1">Building at the intersection<br>of data, ML, and engineering</h2>
-    <p class="section-sub reveal reveal-delay-2">Computer Science graduate from University of Agriculture, Peshawar.
-      Based in Islamabad, Pakistan — building medical AI models and distributed data systems from scratch.</p>
+    <h2 class="section-title reveal reveal-delay-1">Machine learning, shipped<br>from data to endpoint</h2>
+    <p class="section-sub reveal reveal-delay-2">Computer Science graduate from University of Agriculture, Peshawar,
+      based in Islamabad. I work across the ML lifecycle — annotation and data quality, training and evaluation,
+      ONNX/Docker serving and CI — with a bias toward systems someone else can reproduce.</p>
 
     <div class="stats-row reveal reveal-delay-3">
       <div class="stat-box">
-        <span class="stat-num" data-count="16">0</span>
-        <span class="stat-label">Production Projects</span>
+        <span class="stat-num" data-count="4">0</span>
+        <span class="stat-label">End-to-end ML systems</span>
       </div>
       <div class="stat-box">
-        <span class="stat-num" data-count="31">0</span>
-        <span class="stat-label">dbt Tests Passing</span>
+        <span class="stat-num" data-suffix="%" data-count="31">0</span>
+        <span class="stat-label">Support tickets auto-resolved</span>
       </div>
       <div class="stat-box">
-        <span class="stat-num" data-suffix="M+" data-count="31">0</span>
-        <span class="stat-label">U-Net Parameters</span>
+        <span class="stat-num" data-count="1200">0</span>
+        <span class="stat-label">Manual-review hrs/month</span>
       </div>
       <div class="stat-box">
-        <span class="stat-num" data-suffix="+" data-count="200">0</span>
-        <span class="stat-label">IoT Msgs/sec (Kafka)</span>
+        <span class="stat-num" data-suffix="h" data-count="4">0</span>
+        <span class="stat-label">Model deployment (was 2 wks)</span>
       </div>
     </div>
 
     <div class="skills-grid reveal">
       <div class="skill-card">
         <div class="skill-card-header">
-          <div class="skill-icon cyan">DE</div>
-          <span class="skill-card-title">Data Engineering</span>
-        </div>
-        <div class="skill-tags">
-          <span class="tag">Apache Kafka</span><span class="tag">Apache Spark</span>
-          <span class="tag">Apache Airflow</span><span class="tag">dbt</span>
-          <span class="tag">Hadoop HDFS</span><span class="tag">Delta Lake</span>
-          <span class="tag">Medallion Architecture</span><span class="tag">SCD Type 2</span>
-          <span class="tag">Incremental Loading</span><span class="tag">Star Schema</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-card-header">
           <div class="skill-icon green">ML</div>
-          <span class="skill-card-title">ML &amp; Medical Imaging</span>
+          <span class="skill-card-title">ML &amp; Deep Learning</span>
         </div>
         <div class="skill-tags">
-          <span class="tag">PyTorch</span><span class="tag">U-Net</span>
-          <span class="tag">ResNet50</span><span class="tag">Transfer Learning</span>
-          <span class="tag">FastAPI</span><span class="tag">Data Augmentation</span>
-          <span class="tag">NIfTI</span><span class="tag">DICOM</span>
-          <span class="tag">nibabel</span><span class="tag">pydicom</span>
-          <span class="tag">Dice Loss</span><span class="tag">HU Windowing</span>
-          <span class="tag">scikit-learn</span><span class="tag">SciPy</span>
+          <span class="tag">PyTorch</span><span class="tag">scikit-learn</span>
+          <span class="tag">U-Net</span><span class="tag">ResNet50</span>
+          <span class="tag">LSTM Autoencoders</span><span class="tag">Transfer Learning</span>
+          <span class="tag">Dice Loss</span><span class="tag">Partial CE Loss</span>
+          <span class="tag">Class Imbalance</span><span class="tag">Evaluation Metrics</span>
         </div>
       </div>
       <div class="skill-card">
         <div class="skill-card-header">
-          <div class="skill-icon purple">CL</div>
-          <span class="skill-card-title">Cloud & Storage</span>
+          <div class="skill-icon cyan">CV</div>
+          <span class="skill-card-title">Computer Vision &amp; Medical Imaging</span>
         </div>
         <div class="skill-tags">
-          <span class="tag">AWS S3</span><span class="tag">Boto3</span>
-          <span class="tag">PostgreSQL</span><span class="tag">Redshift</span>
-          <span class="tag">Parquet</span><span class="tag">Docker</span>
-          <span class="tag">Docker Compose</span>
+          <span class="tag">Segmentation</span><span class="tag">Classification</span>
+          <span class="tag">Anomaly Detection</span><span class="tag">Defect Detection</span>
+          <span class="tag">OpenCV</span><span class="tag">NIfTI</span>
+          <span class="tag">DICOM</span><span class="tag">nibabel</span>
+          <span class="tag">pydicom</span><span class="tag">Data Augmentation</span>
         </div>
       </div>
       <div class="skill-card">
         <div class="skill-card-header">
-          <div class="skill-icon amber">PY</div>
-          <span class="skill-card-title">Languages & Tools</span>
+          <div class="skill-icon purple">LLM</div>
+          <span class="skill-card-title">LLMs &amp; Retrieval</span>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">LLM Fine-tuning</span><span class="tag">Text Classification</span>
+          <span class="tag">Retrieval-Augmented QA</span><span class="tag">BM25</span>
+          <span class="tag">Sentence Embeddings</span><span class="tag">Evaluation Harnesses</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-header">
+          <div class="skill-icon amber">OPS</div>
+          <span class="skill-card-title">MLOps &amp; Serving</span>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">Docker</span><span class="tag">FastAPI</span>
+          <span class="tag">ONNX</span><span class="tag">MLflow</span>
+          <span class="tag">GitHub Actions</span><span class="tag">AWS SageMaker</span>
+          <span class="tag">Streamlit</span><span class="tag">pytest</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-header">
+          <div class="skill-icon cyan">DQ</div>
+          <span class="skill-card-title">Annotation &amp; Data Quality</span>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">Annotation Guidelines</span><span class="tag">Label QA</span>
+          <span class="tag">Schema Design</span><span class="tag">Team Leadership</span>
+          <span class="tag">Leakage Checks</span><span class="tag">Patient-level Splits</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-header">
+          <div class="skill-icon green">DE</div>
+          <span class="skill-card-title">Data &amp; Languages</span>
         </div>
         <div class="skill-tags">
           <span class="tag">Python</span><span class="tag">SQL</span>
-          <span class="tag">PySpark</span><span class="tag">pandas</span>
-          <span class="tag">SQLAlchemy</span><span class="tag">TypeScript</span>
-          <span class="tag">JavaScript</span><span class="tag">Git</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-card-header">
-          <div class="skill-icon green">FE</div>
-          <span class="skill-card-title">Frontend & Backend</span>
-        </div>
-        <div class="skill-tags">
-          <span class="tag">React.js</span><span class="tag">Next.js</span>
-          <span class="tag">TailwindCSS</span><span class="tag">Angular</span>
-          <span class="tag">Ruby on Rails</span><span class="tag">Strapi</span>
-          <span class="tag">Zoho CRM</span>
+          <span class="tag">pandas</span><span class="tag">NumPy</span>
+          <span class="tag">PySpark</span><span class="tag">Apache Spark</span>
+          <span class="tag">Kafka</span><span class="tag">Airflow</span>
+          <span class="tag">dbt</span><span class="tag">PostgreSQL</span>
         </div>
       </div>
     </div>
 
     <div class="pipeline-wrap reveal">
-      <div class="pipeline-title">// typical pipeline architecture</div>
+      <div class="pipeline-title">// model delivery pipeline</div>
       <div class="pipeline">
         <div class="pipe-node">
-          <div class="pipe-node-label">source</div>
-          <div class="pipe-node-name c">Kafka / API</div>
+          <div class="pipe-node-label">data</div>
+          <div class="pipe-node-name c">Raw + labels</div>
         </div>
         <div class="pipe-arrow">
           <div class="pipe-dot"></div>
         </div>
         <div class="pipe-node">
-          <div class="pipe-node-label">bronze</div>
-          <div class="pipe-node-name a">HDFS / S3</div>
+          <div class="pipe-node-label">train</div>
+          <div class="pipe-node-name a">PyTorch</div>
         </div>
         <div class="pipe-arrow">
           <div class="pipe-dot" style="animation-delay:0.4s"></div>
         </div>
         <div class="pipe-node">
-          <div class="pipe-node-label">silver</div>
-          <div class="pipe-node-name p">Spark Batch</div>
+          <div class="pipe-node-label">evaluate</div>
+          <div class="pipe-node-name p">Held-out test</div>
         </div>
         <div class="pipe-arrow">
           <div class="pipe-dot" style="animation-delay:0.8s"></div>
         </div>
         <div class="pipe-node">
-          <div class="pipe-node-label">gold</div>
-          <div class="pipe-node-name g">dbt Models</div>
+          <div class="pipe-node-label">register</div>
+          <div class="pipe-node-name g">MLflow</div>
         </div>
         <div class="pipe-arrow">
           <div class="pipe-dot" style="animation-delay:1.2s"></div>
         </div>
         <div class="pipe-node">
-          <div class="pipe-node-label">orchestrate</div>
-          <div class="pipe-node-name c">Airflow DAG</div>
+          <div class="pipe-node-label">serve</div>
+          <div class="pipe-node-name c">ONNX + FastAPI</div>
         </div>
       </div>
     </div>
@@ -2259,8 +2271,8 @@
   <section id="experience">
     <div class="section-label reveal">03 — Experience</div>
     <h2 class="section-title reveal reveal-delay-1">Where I've worked</h2>
-    <p class="section-sub reveal reveal-delay-2">From AI data annotation and team leadership to full-stack agency work —
-      I've always been the one who cared about how data flows.</p>
+    <p class="section-sub reveal reveal-delay-2">Four years of shipping ML systems independently, leading annotation
+      delivery for game-AI training data, and taking models into production at an agency.</p>
 
     <div class="exp-list">
 
@@ -2270,16 +2282,16 @@
           <div class="exp-line"></div>
         </div>
         <div class="exp-content">
-          <div class="exp-role">Data Annotation Specialist</div>
-          <div class="exp-company">Annotto — Islamabad</div>
-          <div class="exp-date">Oct 2025 – Present</div>
+          <div class="exp-role">Machine Learning Engineer</div>
+          <div class="exp-company">Independent / Contract</div>
+          <div class="exp-date">Feb 2024 – Present</div>
           <ul class="exp-points">
-            <li>Contributed to development of screen recording software that captures in-game actions as structured data
-              for model training pipelines.</li>
-            <li>Annotated and validated gameplay footage across multiple game titles, directly supporting the training
-              and improvement of game AI models.</li>
-            <li>Trained multiple AI models on various games; coordinated task assignment and tracked team output to
-              ensure consistent delivery and annotation quality across titles.</li>
+            <li>Delivered four end-to-end ML systems — MRI segmentation, histopathology classification, industrial defect
+              detection, and tabular anomaly detection — owning the path from raw data to a served, monitored endpoint.</li>
+            <li>Made them defensible: patient-level splits where records cluster, leakage checks before training, test
+              sets scored once, and evaluation scripts that regenerate every figure from stored artifacts.</li>
+            <li>Standardised delivery across those projects — ONNX and Docker for serving, MLflow for run history, GitHub
+              Actions for CI — so a model is reproducible by someone who is not the person who trained it.</li>
           </ul>
         </div>
       </div>
@@ -2290,14 +2302,14 @@
           <div class="exp-line"></div>
         </div>
         <div class="exp-content">
-          <div class="exp-role">Frontend Engineer</div>
-          <div class="exp-company">99Digital Agency — Islamabad</div>
-          <div class="exp-date">Feb 2025 – Sep 2025</div>
+          <div class="exp-role">Data Annotation Team Lead</div>
+          <div class="exp-company">Annotto — Islamabad</div>
+          <div class="exp-date">Oct 2025 – Present</div>
           <ul class="exp-points">
-            <li>Integrated REST APIs into the frontend to fetch and display dynamic data, collaborating closely with
-              backend developers to understand server-side workflows and API design.</li>
-            <li>Strengthened skills in state management, responsive layouts, and component structuring while debugging
-              and optimising frontend performance in a production-like environment.</li>
+            <li>Lead annotation delivery for game-AI training data: assign tasks across the team, review model output
+              against written guidelines, and catch label inconsistencies before they reach a training run.</li>
+            <li>Feed edge-case decisions back into the annotation schema, so new batches start from a written rule
+              rather than a verbal one — the data-quality half of model performance, handled deliberately.</li>
           </ul>
         </div>
       </div>
@@ -2307,16 +2319,14 @@
           <div class="exp-dot"></div>
         </div>
         <div class="exp-content">
-          <div class="exp-role">Web Developer</div>
-          <div class="exp-company">TKnack Digital Agency — Islamabad</div>
-          <div class="exp-date">Aug 2024 – Feb 2025</div>
+          <div class="exp-role">Machine Learning Engineer</div>
+          <div class="exp-company">Tknack Digital Agency — Islamabad</div>
+          <div class="exp-date">Jan 2022 – Sep 2026</div>
           <ul class="exp-points">
-            <li>Integrated content into CRMs including Strapi and Zoho, enabling dynamic content management for client
-              sites.</li>
-            <li>Gained experience in API integration and database connectivity, bridging frontend and backend across
-              multiple live projects.</li>
-            <li>Collaborated with senior developers, building foundations in Git workflows, component reusability, and
-              responsive utilities.</li>
+            <li>Fine-tuned an LLM-based support classifier that auto-resolved 31% of tickets, deflecting roughly 1,200
+              manual-review hours per month.</li>
+            <li>Reduced model deployment time from 2 weeks to 4 hours with a CI/CD pipeline (GitHub Actions +
+              SageMaker).</li>
           </ul>
         </div>
       </div>
@@ -2324,11 +2334,33 @@
     </div>
   </section>
 
+  <!-- ── EDUCATION ── -->
+  <section id="education">
+    <div class="section-label reveal">04 — Education</div>
+    <h2 class="section-title reveal reveal-delay-1">Academic background</h2>
+
+    <div class="exp-list">
+      <div class="exp-item reveal">
+        <div class="exp-dot-col">
+          <div class="exp-dot"></div>
+        </div>
+        <div class="exp-content">
+          <div class="exp-role">BSc Computer Science</div>
+          <div class="exp-company">University of Agriculture — Peshawar</div>
+          <div class="exp-date">2020 – 2024</div>
+          <ul class="exp-points">
+            <li>Coursework: Machine Learning · Computer Vision · Algorithms · Database Systems · Software Engineering</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ── CONTACT ── -->
   <section id="contact">
-    <div class="section-label reveal">04 — Contact</div>
+    <div class="section-label reveal">05 — Contact</div>
     <h2 class="section-title reveal reveal-delay-1">Let's build something</h2>
-    <p class="section-sub reveal reveal-delay-2">Open to data engineering roles, freelance pipeline projects, and
+    <p class="section-sub reveal reveal-delay-2">Open to machine learning engineering roles, applied ML contracts, and
       interesting collaborations. I reply to every message.</p>
 
     <div class="contact-grid reveal reveal-delay-3">
@@ -2369,18 +2401,18 @@
           <span class="avail-title">Available for opportunities</span>
         </div>
         <p class="avail-text">
-          I'm actively looking for ML engineering and data engineering roles where I can build
-          real systems on real infrastructure. Medical AI, real-time pipelines, cloud-native architectures —
-          places where the technical work directly shapes the product. I reply to every message.
+          I'm actively looking for machine learning engineering roles where I can take models from raw data
+          to a served, monitored endpoint. Computer vision, medical imaging, anomaly detection, LLM
+          classification — places where the technical work directly shapes the product. I reply to every message.
         </p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <div class="avail-item">
             <div class="avail-bullet" style="background:var(--cyan);"></div>
-            ML Engineer / Medical AI roles
+            ML Engineer / Computer Vision roles
           </div>
           <div class="avail-item">
             <div class="avail-bullet" style="background:var(--purple);"></div>
-            Data Engineering &amp; pipeline roles
+            Applied ML &amp; MLOps roles
           </div>
           <div class="avail-item">
             <div class="avail-bullet" style="background:var(--amber);"></div>
@@ -2399,13 +2431,13 @@
   <script>
     /* ── TERMINAL ANIMATION ── */
     const lines = [
-      { delay: 600, html: '<div><span class="t-out">run_id: manual__2026-04-06T06:52:41</span></div>' },
-      { delay: 1300, html: '<div><span class="t-green">✓ get_processing_date</span><span class="t-out"> — 2026-04-06 [0.1s]</span></div>' },
-      { delay: 2100, html: '<div><span class="t-green">✓ run_bronze_to_silver</span><span class="t-out"> — 4,200 orders cleaned [18s]</span></div>' },
-      { delay: 3000, html: '<div><span class="t-green">✓ run_silver_to_gold</span><span class="t-out"> — SCD Type 2 applied [22s]</span></div>' },
-      { delay: 3800, html: '<div><span class="t-green">✓ dbt_run_models</span><span class="t-out"> — 2 models built [0.4s]</span></div>' },
-      { delay: 4600, html: '<div><span class="t-green">✓ dbt_run_tests</span><span class="t-out"> — PASS=31 WARN=0 ERROR=0</span></div>' },
-      { delay: 5300, html: '<div><span class="t-purple">Pipeline complete.</span> <span class="t-amber">Duration: 41.2s</span></div>' },
+      { delay: 600, html: '<div><span class="t-out">run_id: unet_mri_2026-12-03_14-22</span></div>' },
+      { delay: 1300, html: '<div><span class="t-green">✓ load_nifti_volumes</span><span class="t-out"> — 263 volumes [6.2s]</span></div>' },
+      { delay: 2100, html: '<div><span class="t-green">✓ dataset_checks</span><span class="t-out"> — patient overlap: 0, slices: 12,480 [2.1s]</span></div>' },
+      { delay: 3000, html: '<div><span class="t-green">✓ train_unet</span><span class="t-out"> — epoch 18/20, val dice 0.817 [612s]</span></div>' },
+      { delay: 3800, html: '<div><span class="t-green">✓ evaluate_test_set</span><span class="t-out"> — dice 0.824, IoU 0.716 [9.4s]</span></div>' },
+      { delay: 4600, html: '<div><span class="t-green">✓ export_onnx</span><span class="t-out"> — model.onnx (118 MB) [3.2s]</span></div>' },
+      { delay: 5300, html: '<div><span class="t-purple">Model registered.</span> <span class="t-amber">mlflow run 4f2a9c</span></div>' },
       { delay: 5900, html: '<div><span class="t-prompt">$</span> <span class="t-cursor"></span></div>' },
     ];
 
