@@ -201,12 +201,15 @@
       max-width: 100%;
       padding: 0 6vw;
       display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
       align-items: center;
       gap: 4rem;
     }
 
     .hero-left {
-      flex: 1;
+      flex: 1 1 420px;
+      min-width: 0;
     }
 
     .hero-tag {
@@ -333,7 +336,7 @@
 
     /* ── TERMINAL ── */
     .hero-right {
-      flex: 1;
+      flex: 1 1 360px;
       max-width: 520px;
       opacity: 0;
       animation: fadeUp 0.8s ease 0.9s forwards;
@@ -1244,7 +1247,6 @@
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
       #hero {
-        flex-direction: column;
         padding-top: 100px;
         gap: 2.5rem;
       }
