@@ -1344,7 +1344,7 @@
 
     <div class="stats-row reveal reveal-delay-3">
       <div class="stat-box">
-        <span class="stat-num" data-count="15">0</span>
+        <span class="stat-num" data-count="16">0</span>
         <span class="stat-label">Production Projects</span>
       </div>
       <div class="stat-box">
@@ -1472,15 +1472,70 @@
     <div class="section-label reveal">02 — Projects</div>
     <h2 class="section-title reveal reveal-delay-1">ML models, pipelines, and systems —<br>built from scratch, on real
       data</h2>
-    <p class="section-sub reveal reveal-delay-2">Latest work: an autoencoder anomaly-detection lab for financial fraud
-      and intrusion-style tabular data, followed by logistics, medical AI, IoT streaming, and production data
-      engineering. Real APIs, real infrastructure, automated quality testing on every project.</p>
+    <p class="section-sub reveal reveal-delay-2">Latest work: retrieval-augmented QA over the scientific literature and
+      a multi-camera anomaly-detection system, alongside an autoencoder lab for financial fraud and intrusion-style
+      tabular data, logistics, medical AI, IoT streaming, and production data engineering. Real APIs, real
+      infrastructure, automated quality testing on every project.</p>
 
     <div class="projects-grid">
 
+      <!-- FEATURED: SCI-RAG RETRIEVAL-AUGMENTED SCIENTIFIC QA -->
+      <div class="project-card featured reveal">
+        <div class="featured-label">latest project - retrieval-augmented LLM question answering</div>
+        <div class="project-header"
+          style="background:linear-gradient(135deg,rgba(0,255,200,0.08),rgba(168,85,247,0.06));">
+          <div>
+            <div class="project-title">Sci-RAG — Retrieval-Augmented Scientific QA</div>
+            <div class="project-date">2026 · in progress</div>
+          </div>
+          <div class="project-badges">
+            <span class="badge cyan">RAG</span>
+            <span class="badge purple">BM25 + Dense</span>
+            <span class="badge green">bge-small-en-v1.5</span>
+            <span class="badge amber">PyTorch / CUDA</span>
+            <span class="badge green">pytest</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <p class="project-desc">
+            A retrieval-augmented question-answering system over 1,659 open-access BMC Cancer papers, built as a real
+            pipeline rather than a notebook: JATS XML parsing, section-aware chunking, three interchangeable retrieval
+            paths, and a CLI evaluation harness that reports ranked-retrieval metrics over hand-labelled evidence spans.
+          </p>
+          <ul class="project-bullets">
+            <li><strong>Corpus and chunking ablation:</strong> 1,659 papers parsed from JATS XML into 54,792
+              section-aware chunks, plus a 45,700-chunk fixed-window baseline so chunking strategies can be compared
+              directly</li>
+            <li><strong>Three retrieval paths behind one interface:</strong> BM25 (bm25s), dense
+              BAAI/bge-small-en-v1.5 in fp16, and reciprocal-rank-fusion hybrid — with a resumable sharded float16
+              embedding cache that fits a 6 GB consumer GPU and survives interruption mid-index</li>
+            <li><strong>Evaluation as a CLI, not a notebook:</strong> an interactive evidence-span labelling tool and a
+              harness reporting hit@k, MRR@10 and nDCG@10, matching gold spans by token coverage; 10 pytest tests cover
+              parsing, chunking, metrics and cache reuse</li>
+            <li><strong>Measured:</strong> BM25 answers in ~2.3 ms per query over 54.8k chunks; answer generation and
+              the full hand-labelled evaluation set are the next milestone</li>
+          </ul>
+          <div class="project-metrics">
+            <div class="metric"><span class="metric-val g">1,659</span><span class="metric-name">papers</span></div>
+            <div class="metric"><span class="metric-val p">54.8k</span><span class="metric-name">section chunks</span>
+            </div>
+            <div class="metric"><span class="metric-val a">2.3 ms</span><span class="metric-name">BM25 / query</span>
+            </div>
+            <div class="metric"><span class="metric-val">10</span><span class="metric-name">tests passing</span></div>
+          </div>
+          <div class="project-stack">
+            <span class="tag">Python</span><span class="tag">BM25 (bm25s)</span>
+            <span class="tag">bge-small-en-v1.5</span><span class="tag">Reciprocal Rank Fusion</span>
+            <span class="tag">PyTorch</span><span class="tag">CUDA</span>
+            <span class="tag">JATS XML</span><span class="tag">pytest</span>
+            <span class="tag">CLI</span><span class="tag">Information Retrieval</span>
+          </div>
+        </div>
+      </div>
+
       <!-- FEATURED: FINANCIAL FRAUD AUTOENCODER LAB -->
       <div class="project-card featured reveal">
-        <div class="featured-label">latest project - anomaly detection + ML serving</div>
+        <div class="featured-label">featured - anomaly detection + ML serving</div>
         <div class="project-header"
           style="background:linear-gradient(135deg,rgba(239,68,68,0.08),rgba(0,255,200,0.05));">
           <div>
@@ -1533,9 +1588,63 @@
         </div>
       </div>
 
+      <!-- FEATURED: VISIONGUARD MULTI-CAMERA ANOMALY DETECTION -->
+      <div class="project-card featured reveal reveal-delay-1">
+        <div class="featured-label">computer vision - multi-camera anomaly detection + operator console</div>
+        <div class="project-header"
+          style="background:linear-gradient(135deg,rgba(168,85,247,0.08),rgba(0,255,200,0.05));">
+          <div>
+            <div class="project-title">VisionGuard — Multi-Camera Anomaly Detection</div>
+            <div class="project-date">2026</div>
+          </div>
+          <div class="project-badges">
+            <span class="badge purple">LSTM Autoencoder</span>
+            <span class="badge cyan">OpenCV</span>
+            <span class="badge green">Textual TUI</span>
+            <span class="badge amber">SQLite</span>
+            <span class="badge green">0.872 AUROC</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <p class="project-desc">
+            A working eight-camera surveillance pipeline that turns a static CCTV mock-up into live anomaly detection:
+            adaptive background subtraction, multi-object tracking, per-camera scene features, per-camera LSTM
+            autoencoders trained only on normal warm-up footage, and a true-colour terminal console for operators.
+          </p>
+          <ul class="project-bullets">
+            <li><strong>Vision front end:</strong> adaptive background subtraction with learning frozen inside tracked
+              boxes, IoU/centroid tracking, and 12 per-camera scene features feeding a per-camera LSTM autoencoder
+              trained on normal windows only</li>
+            <li><strong>Calibration instead of magic thresholds:</strong> each camera is calibrated on held-out windows
+              (p97 error plus median + 3·MAD, EMA smoothing and hysteresis), then measured at 0.872 AUROC and 0.967
+              specificity over 7,216 scored windows and 16 labelled injections</li>
+            <li><strong>Honest reporting:</strong> the weakest camera (CAM-06, 0.60 AUROC) is reported in the results
+              rather than hidden, with the causes documented</li>
+            <li><strong>Explainable events:</strong> a correlation layer turns scores into named events — tailgate,
+              unbadged access, after-hours presence, loitering, crowding, abandoned object, restricted vehicle — stored
+              in SQLite WAL and rendered in a live Textual console; 31 pytest tests cover rules, calibration, storage
+              and end-to-end start/stop</li>
+          </ul>
+          <div class="project-metrics">
+            <div class="metric"><span class="metric-val g">0.872</span><span class="metric-name">AUROC</span></div>
+            <div class="metric"><span class="metric-val p">0.967</span><span class="metric-name">specificity</span>
+            </div>
+            <div class="metric"><span class="metric-val a">8</span><span class="metric-name">cameras</span></div>
+            <div class="metric"><span class="metric-val">31</span><span class="metric-name">tests passing</span></div>
+          </div>
+          <div class="project-stack">
+            <span class="tag">Python</span><span class="tag">PyTorch</span>
+            <span class="tag">LSTM Autoencoder</span><span class="tag">OpenCV</span>
+            <span class="tag">Background Subtraction</span><span class="tag">IoU Tracking</span>
+            <span class="tag">Textual</span><span class="tag">SQLite (WAL)</span>
+            <span class="tag">Anomaly Detection</span><span class="tag">pytest</span>
+          </div>
+        </div>
+      </div>
+
       <!-- ── FEATURED: GLOBAL LOGISTICS PLATFORM ── -->
       <div class="project-card featured reveal">
-        <div class="featured-label">flagship project — most architecturally complex</div>
+        <div class="featured-label">flagship project - most architecturally complex</div>
         <div class="project-header"
           style="background:linear-gradient(135deg,rgba(245,158,11,0.09),rgba(0,255,200,0.05));">
           <div>
