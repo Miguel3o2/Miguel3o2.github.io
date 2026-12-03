@@ -7,22 +7,22 @@
   <title>Umar Ahmad — Machine Learning Engineer</title>
   <style>
     :root {
-      --bg: #080c14;
-      --bg2: #0d1221;
-      --bg3: #111827;
-      --card: #0f1729;
-      --border: rgba(0, 255, 200, 0.10);
-      --border2: rgba(0, 255, 200, 0.22);
-      --cyan: #00ffc8;
-      --cyan2: #00c9a0;
-      --purple: #a855f7;
-      --purple2: #7c3aed;
-      --amber: #f59e0b;
-      --red: #ef4444;
-      --green: #22c55e;
-      --text: #e2e8f0;
-      --text2: #94a3b8;
-      --text3: #64748b;
+      --bg: #0a0a0a;
+      --bg2: #111111;
+      --bg3: #171717;
+      --card: #131313;
+      --border: rgba(246, 244, 236, 0.10);
+      --border2: rgba(246, 244, 236, 0.22);
+      --cyan: #f6f4ec;
+      --cyan2: #cfccc3;
+      --purple: #f6f4ec;
+      --purple2: #cfccc3;
+      --amber: #f6f4ec;
+      --red: #f6f4ec;
+      --green: #f6f4ec;
+      --text: #eae7df;
+      --text2: #c6c3ba;
+      --text3: #8f8c85;
       --mono: 'Courier New', monospace;
       --sans: 'Segoe UI', system-ui, sans-serif;
     }
@@ -50,8 +50,8 @@
       position: fixed;
       inset: 0;
       background-image:
-        linear-gradient(rgba(0, 255, 200, 0.025) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 255, 200, 0.025) 1px, transparent 1px);
+        linear-gradient(rgba(246, 244, 236, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(246, 244, 236, 0.025) 1px, transparent 1px);
       background-size: 48px 48px;
       pointer-events: none;
       z-index: 0;
@@ -66,7 +66,7 @@
       transform: translateX(-50%);
       width: 800px;
       height: 600px;
-      background: radial-gradient(ellipse at center, rgba(0, 255, 200, 0.04) 0%, transparent 65%);
+      background: radial-gradient(ellipse at center, rgba(246, 244, 236, 0.04) 0%, transparent 65%);
       pointer-events: none;
       z-index: 0;
     }
@@ -78,7 +78,7 @@
       left: 0;
       right: 0;
       z-index: 100;
-      background: rgba(8, 12, 20, 0.88);
+      background: rgba(10, 10, 10, 0.88);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
@@ -240,7 +240,7 @@
       line-height: 1.05;
       letter-spacing: -0.02em;
       margin-bottom: 0.5rem;
-      color: #fff;
+      color: #f7f5ee;
       opacity: 0;
       animation: fadeUp 0.7s ease 0.35s forwards;
     }
@@ -290,7 +290,7 @@
 
     .btn-primary {
       background: var(--cyan);
-      color: #080c14;
+      color: #0a0a0a;
       font-family: var(--mono);
       font-size: 13px;
       font-weight: 700;
@@ -329,7 +329,7 @@
     }
 
     .btn-secondary:hover {
-      background: rgba(0, 255, 200, 0.07);
+      background: rgba(246, 244, 236, 0.07);
       border-color: var(--cyan);
       transform: translateY(-2px);
     }
@@ -343,17 +343,17 @@
     }
 
     .terminal {
-      background: #050810;
+      background: #080808;
       border: 1px solid var(--border2);
       border-radius: 10px;
       overflow: hidden;
       font-family: var(--mono);
       font-size: 13px;
-      box-shadow: 0 0 60px rgba(0, 255, 200, 0.04);
+      box-shadow: 0 0 60px rgba(246, 244, 236, 0.04);
     }
 
     .terminal-bar {
-      background: #0d1221;
+      background: #111111;
       padding: 10px 16px;
       display: flex;
       align-items: center;
@@ -368,15 +368,15 @@
     }
 
     .tdot-r {
-      background: #ff5f57;
+      background: #f6f4ec;
     }
 
     .tdot-y {
-      background: #ffbd2e;
+      background: #cfccc3;
     }
 
     .tdot-g {
-      background: #28ca41;
+      background: #f6f4ec;
     }
 
     .terminal-title {
@@ -459,7 +459,7 @@
       font-size: clamp(28px, 4vw, 44px);
       font-weight: 700;
       letter-spacing: -0.02em;
-      color: #fff;
+      color: #f7f5ee;
       margin-bottom: 0.6rem;
       line-height: 1.15;
     }
@@ -492,7 +492,7 @@
     }
 
     .stat-box:hover {
-      background: #121d35;
+      background: #1c1c1c;
     }
 
     .stat-num {
@@ -531,7 +531,7 @@
     .skill-card:hover {
       border-color: var(--border2);
       transform: translateY(-3px);
-      background: #121d35;
+      background: #1c1c1c;
     }
 
     .skill-card-header {
@@ -554,22 +554,22 @@
     }
 
     .skill-icon.cyan {
-      background: rgba(0, 255, 200, 0.12);
+      background: rgba(246, 244, 236, 0.12);
       color: var(--cyan);
     }
 
     .skill-icon.purple {
-      background: rgba(168, 85, 247, 0.12);
+      background: rgba(246, 244, 236, 0.12);
       color: var(--purple);
     }
 
     .skill-icon.amber {
-      background: rgba(245, 158, 11, 0.12);
+      background: rgba(246, 244, 236, 0.12);
       color: var(--amber);
     }
 
     .skill-icon.green {
-      background: rgba(34, 197, 94, 0.12);
+      background: rgba(246, 244, 236, 0.12);
       color: var(--green);
     }
 
@@ -628,7 +628,7 @@
 
     .pipe-node {
       flex: 1;
-      background: #080c14;
+      background: #0a0a0a;
       border: 1px solid var(--border2);
       border-radius: 7px;
       padding: 12px 14px;
@@ -755,12 +755,12 @@
     }
 
     .project-card.featured {
-      border-color: rgba(0, 255, 200, 0.18);
+      border-color: rgba(246, 244, 236, 0.18);
       grid-column: span 2;
     }
 
     .project-card.featured:hover {
-      border-color: rgba(0, 255, 200, 0.35);
+      border-color: rgba(246, 244, 236, 0.35);
     }
 
     .featured-label {
@@ -770,7 +770,7 @@
       letter-spacing: 0.15em;
       text-transform: uppercase;
       padding: 6px 12px;
-      background: rgba(0, 255, 200, 0.07);
+      background: rgba(246, 244, 236, 0.07);
       border-bottom: 1px solid var(--border);
       display: flex;
       align-items: center;
@@ -787,7 +787,7 @@
     }
 
     .project-header {
-      background: linear-gradient(135deg, rgba(0, 255, 200, 0.05), rgba(168, 85, 247, 0.05));
+      background: linear-gradient(135deg, rgba(246, 244, 236, 0.05), rgba(246, 244, 236, 0.05));
       border-bottom: 1px solid var(--border);
       padding: 1.25rem 1.5rem;
       display: flex;
@@ -797,21 +797,21 @@
     }
 
     .project-header.purple-grad {
-      background: linear-gradient(135deg, rgba(168, 85, 247, 0.07), rgba(0, 255, 200, 0.03));
+      background: linear-gradient(135deg, rgba(246, 244, 236, 0.07), rgba(246, 244, 236, 0.03));
     }
 
     .project-header.amber-grad {
-      background: linear-gradient(135deg, rgba(245, 158, 11, 0.07), rgba(168, 85, 247, 0.03));
+      background: linear-gradient(135deg, rgba(246, 244, 236, 0.07), rgba(246, 244, 236, 0.03));
     }
 
     .project-header.green-grad {
-      background: linear-gradient(135deg, rgba(34, 197, 94, 0.06), rgba(0, 255, 200, 0.03));
+      background: linear-gradient(135deg, rgba(246, 244, 236, 0.06), rgba(246, 244, 236, 0.03));
     }
 
     .project-title {
       font-size: 15px;
       font-weight: 600;
-      color: #fff;
+      color: #f7f5ee;
       margin-bottom: 4px;
     }
 
@@ -837,27 +837,27 @@
     }
 
     .badge.cyan {
-      background: rgba(0, 255, 200, 0.10);
+      background: rgba(246, 244, 236, 0.10);
       color: var(--cyan);
-      border: 1px solid rgba(0, 255, 200, 0.2);
+      border: 1px solid rgba(246, 244, 236, 0.2);
     }
 
     .badge.purple {
-      background: rgba(168, 85, 247, 0.10);
+      background: rgba(246, 244, 236, 0.10);
       color: var(--purple);
-      border: 1px solid rgba(168, 85, 247, 0.2);
+      border: 1px solid rgba(246, 244, 236, 0.2);
     }
 
     .badge.amber {
-      background: rgba(245, 158, 11, 0.10);
+      background: rgba(246, 244, 236, 0.10);
       color: var(--amber);
-      border: 1px solid rgba(245, 158, 11, 0.2);
+      border: 1px solid rgba(246, 244, 236, 0.2);
     }
 
     .badge.green {
-      background: rgba(34, 197, 94, 0.08);
+      background: rgba(246, 244, 236, 0.08);
       color: var(--green);
-      border: 1px solid rgba(34, 197, 94, 0.2);
+      border: 1px solid rgba(246, 244, 236, 0.2);
     }
 
     .project-body {
@@ -1000,7 +1000,7 @@
     .exp-role {
       font-size: 15px;
       font-weight: 600;
-      color: #fff;
+      color: #f7f5ee;
       margin-bottom: 2px;
     }
 
@@ -1084,7 +1084,7 @@
       width: 38px;
       height: 38px;
       border-radius: 8px;
-      background: rgba(0, 255, 200, 0.08);
+      background: rgba(246, 244, 236, 0.08);
       border: 1px solid var(--border);
       display: flex;
       align-items: center;
@@ -1111,8 +1111,8 @@
     }
 
     .availability-card {
-      background: rgba(0, 255, 200, 0.03);
-      border: 1px solid rgba(0, 255, 200, 0.14);
+      background: rgba(246, 244, 236, 0.03);
+      border: 1px solid rgba(246, 244, 236, 0.14);
       border-radius: 10px;
       padding: 2rem;
     }
@@ -1146,7 +1146,7 @@
     .skill-card:hover {
       border-color: var(--border2);
       transform: translateY(-3px) scale(1.006);
-      background: #121d35;
+      background: #1c1c1c;
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1219,11 +1219,11 @@
     .project-bullets code {
       font-family: var(--mono);
       font-size: 11px;
-      background: rgba(0, 255, 200, 0.08);
+      background: rgba(246, 244, 236, 0.08);
       color: var(--cyan);
       padding: 1px 5px;
       border-radius: 3px;
-      border: 1px solid rgba(0, 255, 200, 0.15);
+      border: 1px solid rgba(246, 244, 236, 0.15);
     }
 
     /* ── SCROLLBAR ── */
@@ -1241,7 +1241,7 @@
     }
 
     ::-webkit-scrollbar-thumb:hover {
-      background: rgba(0, 255, 200, 0.35);
+      background: rgba(246, 244, 236, 0.35);
     }
 
     /* ── RESPONSIVE ── */
@@ -1497,7 +1497,7 @@
       <div class="project-card featured reveal">
         <div class="featured-label">latest project - retrieval-augmented LLM question answering</div>
         <div class="project-header"
-          style="background:linear-gradient(135deg,rgba(0,255,200,0.08),rgba(168,85,247,0.06));">
+          style="background:linear-gradient(135deg,rgba(246, 244, 236, 0.08),rgba(246, 244, 236, 0.06));">
           <div>
             <div class="project-title">Sci-RAG — Retrieval-Augmented Scientific QA</div>
             <div class="project-date">2026 · in progress</div>
@@ -1551,7 +1551,7 @@
       <div class="project-card featured reveal">
         <div class="featured-label">featured - anomaly detection + ML serving</div>
         <div class="project-header"
-          style="background:linear-gradient(135deg,rgba(239,68,68,0.08),rgba(0,255,200,0.05));">
+          style="background:linear-gradient(135deg,rgba(246, 244, 236, 0.08),rgba(246, 244, 236, 0.05));">
           <div>
             <div class="project-title">Financial Fraud Autoencoder Lab</div>
             <div class="project-date">May 2026</div>
@@ -1606,7 +1606,7 @@
       <div class="project-card featured reveal reveal-delay-1">
         <div class="featured-label">computer vision - multi-camera anomaly detection + operator console</div>
         <div class="project-header"
-          style="background:linear-gradient(135deg,rgba(168,85,247,0.08),rgba(0,255,200,0.05));">
+          style="background:linear-gradient(135deg,rgba(246, 244, 236, 0.08),rgba(246, 244, 236, 0.05));">
           <div>
             <div class="project-title">VisionGuard — Multi-Camera Anomaly Detection</div>
             <div class="project-date">2026</div>
@@ -1660,7 +1660,7 @@
       <div class="project-card featured reveal">
         <div class="featured-label">flagship project - most architecturally complex</div>
         <div class="project-header"
-          style="background:linear-gradient(135deg,rgba(245,158,11,0.09),rgba(0,255,200,0.05));">
+          style="background:linear-gradient(135deg,rgba(246, 244, 236, 0.09),rgba(246, 244, 236, 0.05));">
           <div>
             <div class="project-title">Global Logistics &amp; Predictive Analytics Platform</div>
             <div class="project-date">May 2026</div>
@@ -1729,7 +1729,7 @@
       <div class="project-card featured reveal">
         <div class="featured-label">medical AI — flagship ML project</div>
         <div class="project-header"
-          style="background:linear-gradient(135deg,rgba(0,255,200,0.07),rgba(168,85,247,0.07));">
+          style="background:linear-gradient(135deg,rgba(246, 244, 236, 0.07),rgba(246, 244, 236, 0.07));">
           <div>
             <div class="project-title">Medical Image Segmentation — U-Net (PyTorch)</div>
             <div class="project-date">Apr 2026</div>
@@ -1782,7 +1782,7 @@
       <div class="project-card featured reveal reveal-delay-1">
         <div class="featured-label">medical AI — classification + inference service</div>
         <div class="project-header"
-          style="background:linear-gradient(135deg,rgba(168,85,247,0.08),rgba(0,255,200,0.04));">
+          style="background:linear-gradient(135deg,rgba(246, 244, 236, 0.08),rgba(246, 244, 236, 0.04));">
           <div>
             <div class="project-title">Breast Cancer Histopathology Classification</div>
             <div class="project-date">Apr 2026</div>
@@ -1877,7 +1877,7 @@
       <div class="project-card featured reveal reveal-delay-1">
         <div class="featured-label">cloud + IoT — end-to-end streaming system</div>
         <div class="project-header"
-          style="background:linear-gradient(135deg,rgba(245,158,11,0.07),rgba(0,255,200,0.05));">
+          style="background:linear-gradient(135deg,rgba(246, 244, 236, 0.07),rgba(246, 244, 236, 0.05));">
           <div>
             <div class="project-title">Industrial IoT Streaming &amp; Analytics Platform</div>
             <div class="project-date">Mar – Apr 2026</div>
@@ -2210,7 +2210,7 @@
       <div class="project-card featured reveal reveal-delay-1">
         <div class="featured-label">academic research — computational accounting &amp; financial modelling</div>
         <div class="project-header"
-          style="background:linear-gradient(135deg,rgba(245,158,11,0.08),rgba(0,255,200,0.05));">
+          style="background:linear-gradient(135deg,rgba(246, 244, 236, 0.08),rgba(246, 244, 236, 0.05));">
           <div>
             <div class="project-title">Python Static &amp; Flexible Budgeting Model</div>
             <div class="project-date">May 2026</div>
